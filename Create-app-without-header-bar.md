@@ -113,4 +113,6 @@ export default HomePage
 ```
 
 Your site should now look like this:
-![Blue React app without header](https://github.com/bruegmann/blue-react/raw/master/recipes/assets/headerless-site-01.png)
+![Blue React app without header](https://user-images.githubusercontent.com/64956470/97289544-9c5cbc80-1847-11eb-85fc-15bedfce7f9a.png)
+
+
